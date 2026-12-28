@@ -1,2 +1,2 @@
 // Version number - increment with each commit
-const APP_VERSION = '46';
+const APP_VERSION = '47';
