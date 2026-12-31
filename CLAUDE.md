@@ -10,7 +10,7 @@ A Python engine for the 2-player abstract strategy game "Acacia" designed by Dea
 ## Repository
 https://github.com/wombatgamefactory/acacia-game
 
-**Published at** https://wombatgamefactory.github.io/acacia-game/ (GitHub Pages).
+**Published at** https://www.wombatgamefactory.com/acacia-game/ (GitHub Pages).
 The studio site (wombatgamefactory.github.io repo) only *links* here — it holds
 no copy of the game, and this repo loads nothing from it. Same arrangement as
 bucket-list-game, fancy-that-game and firefly-festival-game.
